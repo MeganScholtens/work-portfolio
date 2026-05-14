@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Megan Scholtens"
+  
+  sidebar: 
+    style: docked
+    contents:
+      - text: "Home"
+        href: index.qmd
+      - text: "Research Focus"
+        href: research_focus.qmd
+      - text: "Portfolio"
+        href: portfolio.qmd
+      - text: "References"
+        href: references.qmd
+
+  navbar:
+    right:
+      - icon: github
+        href: https://github.com/
+        aria-label: GitHub
+
+  page-footer:
+    center:
+      - text: "Built with love and Quarto"
+        href: https://quarto.org
+
+format:
+  html:
+    theme: 
+      light: flatly
+    toc: true
